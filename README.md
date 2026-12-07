@@ -13,3 +13,5 @@ The authenticated requests go to `/v3/cryptocurrency/quotes/latest` and `/v4/dex
 A quote represents a published price at a given time. To inspect an actual swap used in the demo, open the finalized [Solana transaction](https://explorer.solana.com/tx/5hPLB14bpGNd3UpnR9pL9CB7qNnSJaFeN9d9SXeHF3hYX2MtJB8eLqyYTnY6kEPpdas5sVzFHpGhnZu5a9vr6Lub) and compare the pool's WSOL and USDC token balances before and after execution.
 
 Use your own API account and keep the key outside the repository. This package contains the integration code; it does not include downloaded API responses.
+
+[CMC_API_USAGE.md](CMC_API_USAGE.md) lists the endpoints and fields the reviewer reads and shows the output of recorded runs.
